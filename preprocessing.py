@@ -2,9 +2,6 @@ import re
 import nltk
 from nltk.corpus import stopwords
 from nltk.stem import WordNetLemmatizer
-nltk.download('punkt')
-nltk.download('stopwords')
-nltk.download('wordnet')
 
 def clean(doc): 
     regex = "[^a-zA-Z.]"
@@ -22,3 +19,4 @@ def clean(doc):
     lemmatized_tokens = [lemmatizer.lemmatize(token) for token in filtered_tokens]
 
     return " ".join(lemmatized_tokens)
+
